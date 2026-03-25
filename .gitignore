@@ -1,0 +1,97 @@
+# 🐍 Python
+
+**pycache**/
+*.py[cod]
+*$py.class
+
+# Virtual Environment
+
+venv/
+env/
+ENV/
+.venv/
+
+# Environment Variables (SECRET)
+
+.env
+
+# Google Credentials (VERY IMPORTANT - DO NOT UPLOAD)
+
+credentials.json
+
+# Logs
+
+*.log
+
+# SQLite Database (if any)
+
+*.sqlite3
+
+# VS Code
+
+.vscode/
+
+# PyCharm
+
+.idea/
+
+# MacOS
+
+.DS_Store
+
+# Windows
+
+Thumbs.db
+
+# Build / Distribution
+
+build/
+dist/
+*.egg-info/
+
+# Coverage / Testing
+
+.coverage
+htmlcov/
+.pytest_cache/
+
+# Uvicorn / FastAPI
+
+*.pid
+
+# Temporary files
+
+*.tmp
+*.bak
+
+# Node (if ever used)
+
+node_modules/
+
+# Jupyter Notebook
+
+.ipynb_checkpoints/
+
+# Cache
+
+.cache/
+
+# mypy / type checking
+
+.mypy_cache/
+
+# Ruff / linting
+
+.ruff_cache/
+
+# Pyre
+
+.pyre/
+
+# C extensions
+
+*.so
+
+# dotenv
+
+*.env
